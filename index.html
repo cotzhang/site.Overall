@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CotZhang - 项目展示</title>
-    <meta name="description" content="CotZhang的主页，Monitor智能设备监控系统、Tempra AI学术写作工具等开源项目。提供设备远程监控、应用管理、学术写作辅助等解决方案。">
-    <meta name="keywords" content="CotZhang, Monitor, Tempra, 设备监控, 学术写作, AI写作, 开源项目, 智能管理, 安卓监控, 论文排版">
+    <meta name="description" content="CotZhang 的个人项目，包括轻律自律应用、轻律管控管理端、Tempra AI 学术写作助手和可联机的第一人称城市模拟游戏《禾川纪事》。">
+    <meta name="keywords" content="CotZhang, 轻律, 轻律管控, 专注, 短视频屏蔽, 设备管理, Tempra, 禾川纪事, 城市模拟游戏, 多人联机, 学术写作, 论文排版">
     <meta name="author" content="CotZhang">
     <meta name="robots" content="index, follow">
     <meta name="googlebot" content="index, follow">
@@ -18,31 +18,21 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://cotzhang.cn/">
     <meta property="og:title" content="CotZhang - 个人开发者项目展示">
-    <meta property="og:description" content="CotZhang的个人开发者主页，展示Monitor智能设备监控系统、Tempra AI学术写作工具等开源项目。">
+    <meta property="og:description" content="探索 CotZhang 的轻律、轻律管控、Tempra 和《禾川纪事》等项目，和朋友一起建城，走进自己设计的街道。">
     <meta property="og:site_name" content="CotZhang">
     <meta property="og:locale" content="zh_CN">
-    <meta property="og:image" content="https://cotzhang.cn/og-image.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
+    <meta property="og:image" content="https://cotzhang.cn/img/qinglv/logo.png">
 
     <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:card" content="summary">
     <meta name="twitter:url" content="https://cotzhang.cn/">
     <meta name="twitter:title" content="CotZhang - 个人开发者项目展示">
-    <meta name="twitter:description" content="CotZhang的个人开发者主页，展示Monitor智能设备监控系统、Tempra AI学术写作工具等开源项目。">
-    <meta name="twitter:image" content="https://cotzhang.cn/og-image.png">
+    <meta name="twitter:description" content="探索 CotZhang 的轻律、轻律管控、Tempra 和《禾川纪事》等项目，和朋友一起建城，走进自己设计的街道。">
+    <meta name="twitter:image" content="https://cotzhang.cn/img/qinglv/logo.png">
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" />
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="manifest" href="/site.webmanifest">
-    <meta name="theme-color" content="#4361ee">
+    <link rel="icon" type="image/svg+xml" href="img/cotzhang.svg">
+    <meta name="theme-color" content="#F3F8FD">
+    <link rel="stylesheet" href="css/home.css">
 
     <!-- Structured Data -->
     <script type="application/ld+json">
@@ -86,21 +76,28 @@
                 "about": {
                     "@id": "https://cotzhang.cn/#person"
                 },
-                "description": "CotZhang的个人开发者主页，展示Monitor智能设备监控系统、Tempra AI学术写作工具等开源项目。",
+                "description": "CotZhang 的个人项目，包括轻律自律应用、轻律管控管理端、Tempra AI 学术写作助手和可联机的第一人称城市模拟游戏《禾川纪事》。",
                 "inLanguage": "zh-CN"
             },
             {
                 "@type": "SoftwareApplication",
-                "name": "Monitor",
+                "name": "轻律",
                 "applicationCategory": "UtilitiesApplication",
                 "operatingSystem": "Android",
-                "offers": {
-                    "@type": "Offer",
-                    "price": "0",
-                    "priceCurrency": "CNY"
-                },
-                "description": "基于 DeviceOwner 底层权限的智能设备管控平台，提供界面级内容管控、AI 实时检测、行为报告与 MonitorClaw 远程助手，覆盖自律与管控双模式。",
-                "url": "https://qinglv.cloud",
+                "description": "按页面屏蔽短视频，跟随课表自动开启专注，管理待办与截止提醒。",
+                "image": "https://cotzhang.cn/img/qinglv/logo.png",
+                "url": "https://qinglv.cloud/",
+                "installUrl": "https://qinglv.cloud/#download",
+                "author": { "@id": "https://cotzhang.cn/#person" }
+            },
+            {
+                "@type": "SoftwareApplication",
+                "name": "轻律管控",
+                "applicationCategory": "UtilitiesApplication",
+                "operatingSystem": "Android, Web",
+                "description": "轻律管理端，支持在设备授权后设置应用限时、审批使用申请和查看使用报告。",
+                "image": "https://cotzhang.cn/img/qinglv/management.webp",
+                "url": "https://monitor.cotzhang.cn/",
                 "author": {
                     "@id": "https://cotzhang.cn/#person"
                 }
@@ -119,964 +116,153 @@
                 "author": {
                     "@id": "https://cotzhang.cn/#person"
                 }
+            },
+            {
+                "@type": "VideoGame",
+                "@id": "https://cotzhang.cn/#hechuan",
+                "name": "禾川纪事",
+                "description": "可联机的第一人称城市模拟游戏。和朋友一起规划街区和交通线路，再到街头步行、驾车或乘坐公共交通。",
+                "genre": "城市模拟",
+                "gamePlatform": ["Web", "Windows", "Android"],
+                "playMode": ["https://schema.org/SinglePlayer", "https://schema.org/MultiPlayer"],
+                "url": "https://hcjs.cotzhang.cn/",
+                "image": "https://cotzhang.cn/img/hechuan/hechuan.webp",
+                "author": { "@id": "https://cotzhang.cn/#person" }
             }
         ]
     }
     </script>
-
-    <style>
-        :root {
-            --primary-color: #4361ee;
-            --secondary-color: #3f37c9;
-            --accent-color: #4cc9f0;
-            --dark-color: #1a1a2e;
-            --light-color: #f8f9fa;
-            --gray-color: #6c757d;
-            --success-color: #4caf50;
-            --card-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
-            --transition: all 0.3s ease;
-            
-            /* 通用圆角令牌（papergen 等区块仍在使用，保留） */
-            --radius-pill: 100px;
-            
-            --papergen-primary: #8B5000;
-            --papergen-surface: #FFF8F5;
-            --papergen-container: #FFFFFF;
-            --papergen-text: #1F1B18;
-            --papergen-text-secondary: #51443D;
-            --papergen-radius: 24px;
-            --papergen-outline: #84746A;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
-        }
-
-        body {
-            background-color: #f5f7fa;
-            color: #333;
-            line-height: 1.6;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .navbar {
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            z-index: 1000;
-            background: rgba(255, 255, 255, 0.72);
-            backdrop-filter: blur(24px);
-            -webkit-backdrop-filter: blur(24px);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-            transition: var(--transition);
-        }
-
-        .navbar.scrolled {
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-        }
-
-        .navbar-content {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            height: 64px;
-        }
-
-        .navbar-brand {
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--dark-color);
-            text-decoration: none;
-        }
-
-        .navbar-links {
-            display: flex;
-            gap: 2rem;
-            list-style: none;
-        }
-
-        .navbar-links a {
-            text-decoration: none;
-            color: var(--gray-color);
-            font-size: 0.95rem;
-            font-weight: 500;
-            transition: var(--transition);
-            position: relative;
-        }
-
-        .navbar-links a:hover {
-            color: var(--primary-color);
-        }
-
-        .navbar-links a::after {
-            content: '';
-            position: absolute;
-            bottom: -4px;
-            left: 0;
-            right: 0;
-            height: 2px;
-            background: var(--primary-color);
-            transform: scaleX(0);
-            transition: transform 0.3s ease;
-        }
-
-        .navbar-links a:hover::after {
-            transform: scaleX(1);
-        }
-
-        .navbar-contact {
-            font-size: 0.85rem;
-            color: var(--gray-color);
-        }
-
-        main {
-            flex: 1;
-            padding-top: 64px;
-        }
-
-        .hero-dual {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            min-height: calc(100vh - 64px);
-        }
-
-        /* ===== Monitor 介绍区：彻底改用 manage-web 根路由(CozyUI / MD3)视觉语言 ===== */
-        .monitor-section {
-            position: relative;
-            overflow: hidden;
-            color: #ffffff;
-            padding: clamp(3rem, 6vw, 5rem) clamp(1.5rem, 4vw, 3.5rem);
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            /* 对齐 manage-web 根路由 Hero：蓝主绿辅融合渐变（自律蓝 → 管控绿） */
-            background: linear-gradient(105deg, #5f97ce 0%, #3d6c9c 46%, #4a7d70 55%, #507b6c 82%, #3d6254 100%);
-        }
-
-        /* 装饰光斑：对齐 manage-web .hero-blob */
-        .monitor-section::before {
-            content: '';
-            position: absolute;
-            width: 340px;
-            height: 340px;
-            top: -130px;
-            right: -110px;
-            border-radius: 50%;
-            background: rgba(255, 255, 255, 0.10);
-            filter: blur(2px);
-            pointer-events: none;
-        }
-
-        .monitor-section::after {
-            content: '';
-            position: absolute;
-            width: 250px;
-            height: 250px;
-            bottom: -120px;
-            left: 35%;
-            border-radius: 50%;
-            background: rgba(168, 212, 188, 0.20);
-            filter: blur(2px);
-            pointer-events: none;
-        }
-
-        .monitor-content {
-            position: relative;
-            z-index: 1;
-        }
-
-        /* 顶部徽章：对齐 manage-web .hero-badge */
-        .monitor-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
-            width: fit-content;
-            padding: 6px 16px;
-            border-radius: 999px;
-            background: rgba(255, 255, 255, 0.16);
-            border: 1px solid rgba(255, 255, 255, 0.28);
-            font-size: 0.875rem;
-            font-weight: 600;
-            letter-spacing: 0.02em;
-            margin-bottom: 1rem;
-        }
-
-        .monitor-badge .material-symbols-outlined {
-            font-size: 18px;
-        }
-
-        /* 产品副标题：承接标题，弱化但保持可读 */
-        .monitor-subtitle {
-            font-size: 1.125rem;
-            font-weight: 600;
-            line-height: 1.4;
-            color: rgba(255, 255, 255, 0.95);
-            margin: -0.25rem 0 1rem;
-            letter-spacing: 0.04em;
-            opacity: 0.92;
-        }
-
-        /* 标题：对齐 manage-web .hero-mode__title (headline-large) */
-        .monitor-title {
-            font-size: 2.125rem;
-            font-weight: 700;
-            line-height: 1.25;
-            letter-spacing: -0.02em;
-            margin: 0 0 0.35rem;
-            text-shadow: 0 2px 16px rgba(14, 26, 18, 0.18);
-        }
-
-        /* 描述：对齐 manage-web .hero-mode__desc */
-        .monitor-desc {
-            font-size: 1rem;
-            line-height: 1.8;
-            color: rgba(255, 255, 255, 0.95);
-            margin: 0 0 1.5rem;
-            max-width: 520px;
-        }
-
-        /* 功能标签：对齐 manage-web .hero-mode__chips */
-        .monitor-features {
-            list-style: none;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-            padding: 0;
-            margin: 0 0 1.75rem;
-        }
-
-        .monitor-features li {
-            padding: 5px 13px;
-            border-radius: 999px;
-            background: rgba(255, 255, 255, 0.12);
-            border: 1px solid rgba(255, 255, 255, 0.24);
-            color: #ffffff;
-            font-size: 0.875rem;
-            font-weight: 500;
-            -webkit-backdrop-filter: blur(4px);
-            backdrop-filter: blur(4px);
-            transition: background-color 0.18s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.18s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-
-        .monitor-features li:hover {
-            background: rgba(255, 255, 255, 0.20);
-            border-color: rgba(255, 255, 255, 0.36);
-        }
-
-        .monitor-buttons {
-            display: flex;
-            gap: 1rem;
-            flex-wrap: wrap;
-            align-items: center;
-        }
-
-        /* 主按钮：对齐 manage-web .hero-mode__action（白底深字实心） */
-        .btn-monitor-primary {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            padding: 0.85rem 2rem;
-            background-color: #ffffff !important;
-            color: #2f5f8f !important;
-            border-radius: 999px;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 0.95rem;
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
-            transition: transform 0.18s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.18s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-
-        .btn-monitor-primary:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.24);
-        }
-
-        .btn-monitor-primary .material-symbols-outlined {
-            font-size: 18px;
-        }
-
-        /* 次按钮：对齐 manage-web .hero-mode__action--ghost（半透明白描边） */
-        .btn-monitor-secondary {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            padding: 0.85rem 2rem;
-            background: rgba(255, 255, 255, 0.10);
-            color: #ffffff;
-            border: 1px solid rgba(255, 255, 255, 0.35);
-            border-radius: 999px;
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 0.95rem;
-            transition: background-color 0.18s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.18s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-
-        .btn-monitor-secondary:hover {
-            background: rgba(255, 255, 255, 0.18);
-            border-color: rgba(255, 255, 255, 0.50);
-        }
-
-        .papergen-section {
-            background: var(--papergen-surface);
-            color: var(--papergen-text);
-            padding: 4rem 3rem;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-        }
-
-        .papergen-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            padding: 0.4rem 1rem;
-            background: rgba(139, 80, 0, 0.08);
-            border: 1px solid rgba(139, 80, 0, 0.2);
-            border-radius: var(--radius-pill);
-            font-size: 0.85rem;
-            color: var(--papergen-primary);
-            margin-bottom: 1.5rem;
-        }
-
-        .papergen-title {
-            font-size: 2.5rem;
-            font-weight: 700;
-            line-height: 1.2;
-            color: var(--papergen-primary);
-            margin-bottom: 1rem;
-        }
-
-        .papergen-desc {
-            font-size: 1.05rem;
-            color: var(--papergen-text-secondary);
-            margin-bottom: 2rem;
-            line-height: 1.7;
-        }
-
-        .papergen-cards {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1rem;
-            margin-bottom: 2rem;
-        }
-
-        .papergen-card {
-            background: var(--papergen-container);
-            border-radius: var(--papergen-radius);
-            padding: 1.2rem;
-            border: 1px solid var(--papergen-outline);
-            display: flex;
-            flex-direction: column;
-            gap: 0.5rem;
-        }
-
-        .papergen-card-icon {
-            font-family: 'Material Symbols Outlined';
-            font-size: 1.5rem;
-            color: var(--papergen-primary);
-        }
-
-        .papergen-card-title {
-            font-size: 0.95rem;
-            font-weight: 600;
-            color: var(--papergen-text);
-        }
-
-        .papergen-card-desc {
-            font-size: 0.8rem;
-            color: var(--papergen-text-secondary);
-            line-height: 1.5;
-        }
-
-        .papergen-buttons {
-            display: flex;
-            gap: 1rem;
-            flex-wrap: wrap;
-        }
-
-        .btn-papergen-filled {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            padding: 0.8rem 1.8rem;
-            background: var(--papergen-primary);
-            color: white;
-            border-radius: 100px;
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 0.9rem;
-            transition: var(--transition);
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
-        }
-
-        .btn-papergen-filled:hover {
-            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
-        }
-
-        .btn-papergen-outlined {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            padding: 0.8rem 1.8rem;
-            background: transparent;
-            color: var(--papergen-primary);
-            border: 1px solid var(--papergen-outline);
-            border-radius: 100px;
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 0.9rem;
-            transition: var(--transition);
-        }
-
-        .btn-papergen-outlined:hover {
-            background: rgba(139, 80, 0, 0.08);
-        }
-
-        .other-projects {
-            padding: 4rem 2rem;
-            max-width: 1200px;
-            margin: 0 auto;
-            width: 100%;
-        }
-
-        .section-title {
-            text-align: center;
-            margin-bottom: 2rem;
-            position: relative;
-        }
-
-        .section-title h2 {
-            display: inline-block;
-            font-size: 1.8rem;
-            color: var(--dark-color);
-            background-color: #f5f7fa;
-            padding: 0 1rem;
-            position: relative;
-            z-index: 1;
-        }
-
-        .section-title::after {
-            content: '';
-            position: absolute;
-            top: 50%;
-            left: 0;
-            right: 0;
-            height: 1px;
-            background-color: #ddd;
-            z-index: 0;
-        }
-
-        .cards-container {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-            gap: 1.5rem;
-            padding: 0 20px;
-        }
-
-        .card {
-            background: white;
-            border-radius: 12px;
-            overflow: hidden;
-            box-shadow: var(--card-shadow);
-            transition: var(--transition);
-            display: flex;
-            flex-direction: column;
-        }
-
-        .card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
-        }
-
-        .card-header {
-            padding: 1.5rem 1.5rem 0;
-        }
-
-        .card-title {
-            font-size: 1.3rem;
-            font-weight: 600;
-            margin-bottom: 0.5rem;
-            color: var(--dark-color);
-        }
-
-        .card-subtitle {
-            font-size: 0.9rem;
-            color: var(--gray-color);
-            margin-bottom: 0.5rem;
-            font-weight: 500;
-        }
-
-        .card-body {
-            padding: 0 1.5rem 1rem;
-            flex: 1;
-        }
-
-        .card-description {
-            color: #555;
-            margin-bottom: 1.5rem;
-            font-size: 0.95rem;
-        }
-
-        .card-footer {
-            padding: 0 1.5rem 1.5rem;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.8rem;
-        }
-
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            padding: 0.6rem 1.2rem;
-            border-radius: 8px;
-            font-size: 0.9rem;
-            font-weight: 500;
-            text-decoration: none;
-            transition: var(--transition);
-            cursor: pointer;
-            border: none;
-            white-space: nowrap;
-        }
-
-        .btn-primary {
-            background-color: var(--primary-color);
-            color: white;
-        }
-
-        .btn-primary:hover {
-            background-color: var(--secondary-color);
-            transform: translateY(-2px);
-        }
-
-        .btn-secondary {
-            background-color: white;
-            color: var(--primary-color);
-            border: 1px solid var(--primary-color);
-        }
-
-        .btn-secondary:hover {
-            background-color: rgba(67, 97, 238, 0.1);
-            transform: translateY(-2px);
-        }
-
-        .btn-disabled {
-            background-color: #e9ecef;
-            color: #adb5bd;
-            cursor: not-allowed;
-        }
-
-        .btn-icon {
-            margin-right: 0.5rem;
-        }
-
-        .badge {
-            display: inline-block;
-            padding: 0.25rem 0.5rem;
-            font-size: 0.75rem;
-            font-weight: 600;
-            border-radius: 4px;
-            margin-left: 0.5rem;
-            vertical-align: middle;
-        }
-
-        .badge-warning {
-            background-color: #fff3cd;
-            color: #856404;
-        }
-
-        .badge-info {
-            background-color: #d1ecf1;
-            color: #0c5460;
-        }
-
-        .badge-dark {
-            background-color: var(--dark-color);
-            color: white;
-        }
-
-        .accordion {
-            margin-top: 2rem;
-            max-width: 1200px;
-            margin-left: auto;
-            margin-right: auto;
-            padding: 0 20px;
-        }
-
-        .accordion-header {
-            background-color: white;
-            border-radius: 8px;
-            padding: 1rem 1.5rem;
-            cursor: pointer;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-            transition: var(--transition);
-        }
-
-        .accordion-header:hover {
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-        }
-
-        .accordion-title {
-            font-weight: 600;
-            color: var(--dark-color);
-        }
-
-        .accordion-icon {
-            transition: var(--transition);
-        }
-
-        .accordion-content {
-            display: none;
-            padding: 1.5rem;
-            background-color: white;
-            border-radius: 0 0 8px 8px;
-            margin-top: -8px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
-        }
-
-        .accordion.active .accordion-icon {
-            transform: rotate(180deg);
-        }
-
-        .accordion.active .accordion-content {
-            display: block;
-        }
-
-        .tool-card {
-            background-color: white;
-            border-radius: 8px;
-            padding: 1rem;
-            margin-bottom: 1rem;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-            transition: var(--transition);
-        }
-
-        .tool-card:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-        }
-
-        .tool-title {
-            font-weight: 600;
-            margin-bottom: 0.5rem;
-            color: var(--dark-color);
-        }
-
-        footer {
-            text-align: center;
-            padding: 1.5rem;
-            color: var(--gray-color);
-            font-size: 0.9rem;
-            background-color: white;
-            border-top: 1px solid #eee;
-        }
-
-        .contact {
-            opacity: 0.7;
-            margin-top: 0.5rem;
-        }
-
-        @media (max-width: 768px) {
-            .navbar-links {
-                display: none;
-            }
-
-            .hero-dual {
-                grid-template-columns: 1fr;
-            }
-
-            .monitor-section, .papergen-section {
-                padding: 3rem 1.5rem;
-            }
-
-            .monitor-title {
-                font-size: 1.75rem;
-            }
-
-            .papergen-title {
-                font-size: 2rem;
-            }
-
-            .papergen-cards {
-                grid-template-columns: 1fr;
-            }
-
-            h1 {
-                font-size: 2rem;
-            }
-
-            .subtitle {
-                font-size: 1rem;
-            }
-
-            .cards-container {
-                grid-template-columns: 1fr;
-            }
-
-            .section-title h2 {
-                font-size: 1.5rem;
-            }
-        }
-        /* ===== PadPlus 2 区块：沿用 PadPlus(padplus2.html) 的 ProBootstrap 视觉语言 =====
-           改为整段全幅绿色 Hero（与 Monitor 区块同属一段，而非浮在灰底上的独立白卡） */
-        .padplus-spotlight {
-            position: relative;
-            overflow: hidden;
-            color: #ffffff;
-            padding: clamp(3rem, 6vw, 5rem) clamp(1.5rem, 4vw, 3.5rem);
-            background: linear-gradient(135deg, #7ed321 0%, #6cb81d 100%);
-            font-family: 'Poppins', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
-        }
-
-        .padplus-spotlight__inner {
-            max-width: 1120px;
-            margin: 0 auto;
-        }
-
-        .padplus-card {
-            max-width: 1120px;
-        }
-
-        /* Hero 文案区：直接铺在绿色区块上，不再套白卡 */
-        .padplus-card__hero {
-            color: #ffffff;
-            padding: 0;
-            margin-bottom: 2rem;
-        }
-
-        .padplus-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
-            padding: 5px 14px;
-            border-radius: 2px;
-            background: rgba(255, 255, 255, 0.18);
-            border: 1px solid rgba(255, 255, 255, 0.35);
-            font-size: 0.8rem;
-            font-weight: 600;
-            letter-spacing: 0.04em;
-            margin-bottom: 1rem;
-        }
-
-        .padplus-card__title {
-            font-size: 2.5rem;
-            font-weight: 700;
-            line-height: 1.15;
-            margin: 0 0 0.25rem;
-            letter-spacing: 0.01em;
-        }
-
-        .padplus-card__lead {
-            font-size: 1.1rem;
-            font-weight: 500;
-            margin: 0 0 1rem;
-            opacity: 0.95;
-        }
-
-        .padplus-card__desc {
-            font-size: 0.95rem;
-            line-height: 1.7;
-            margin: 0 0 1.5rem;
-            color: rgba(255, 255, 255, 0.9);
-            max-width: 560px;
-        }
-
-        .padplus-card__actions {
-            display: flex;
-            gap: 0.75rem;
-            flex-wrap: wrap;
-        }
-
-        /* 主按钮：在绿色 Hero 上用白底绿字保证对比（PadPlus .btn-primary 的同色系演化） */
-        .btn-padplus-primary {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            padding: 14px 28px;
-            background: #ffffff;
-            color: #7ed321;
-            border: 1px solid #ffffff;
-            border-radius: 2px;
-            text-decoration: none;
-            font-weight: 700;
-            font-size: 0.95rem;
-            letter-spacing: 0.03em;
-            transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
-        }
-
-        .btn-padplus-primary:hover {
-            background: #83dc22;
-            border-color: #83dc22;
-            color: #ffffff;
-            transform: scale(0.98);
-        }
-
-        /* 幽灵按钮：对齐 PadPlus .btn-ghost（透明白边） */
-        .btn-padplus-ghost {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            padding: 14px 28px;
-            background: transparent;
-            color: #ffffff;
-            border: 1px solid #ffffff;
-            border-radius: 2px;
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 0.95rem;
-            letter-spacing: 0.03em;
-            transition: background-color 0.2s ease, color 0.2s ease;
-        }
-
-        .btn-padplus-ghost:hover {
-            background: #ffffff;
-            color: #7ed321;
-        }
-
-        /* 功能列表：对齐 PadPlus .service（大号绿色图标） */
-        .padplus-card__body {
-            padding: 0;
-            background: transparent;
-        }
-
-        .padplus-card__body h3 {
-            font-size: 1.1rem;
-            font-weight: 700;
-            color: #ffffff;
-            margin: 0 0 1.25rem;
-        }
-
-        .padplus-features {
-            list-style: none;
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 0.75rem 1.5rem;
-            padding: 0;
-            margin: 0;
-        }
-
-        .padplus-features li {
-            display: flex;
-            align-items: center;
-            gap: 0.6rem;
-            font-size: 0.9rem;
-            color: rgba(255, 255, 255, 0.92);
-        }
-
-        .padplus-features li i {
-            color: #ffffff;
-            font-size: 1.1rem;
-            flex-shrink: 0;
-        }
-
-        @media (max-width: 768px) {
-            .padplus-card__title {
-                font-size: 1.9rem;
-            }
-
-            .padplus-features {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
 </head>
 <body>
     <header>
-        <nav class="navbar" id="navbar" aria-label="主导航">
-            <div class="navbar-content">
-                <a href="#" class="navbar-brand" aria-label="CotZhang 首页">CotZhang</a>
-                <ul class="navbar-links" role="menubar">
-                    <li role="none"><a href="#home" role="menuitem">首页</a></li>
-                    <li role="none"><a href="#monitor" role="menuitem">Monitor</a></li>
-                    <li role="none"><a href="#papergen" role="menuitem">Tempra</a></li>
-                    <li role="none"><a href="#other-projects" role="menuitem">其他项目</a></li>
-                </ul>
-                <span class="navbar-contact" aria-label="联系邮箱">cot@cotzhang.cn</span>
-            </div>
+        <nav class="navbar wrap" aria-label="项目导航">
+            <a href="#home" class="brand" aria-label="CotZhang 首页">
+                <img src="img/cotzhang.svg" alt="" width="36" height="36">CotZhang
+            </a>
+            <button class="navbar-toggle" type="button" aria-controls="project-links" aria-expanded="false" aria-label="项目导航">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="navbar-links" id="project-links">
+                <li><a href="#qinglv" aria-current="location">轻律</a></li>
+                <li><a href="#management">管理端</a></li>
+                <li><a href="#papergen">Tempra</a></li>
+                <li><a href="#hechuan">禾川纪事</a></li>
+                <li><a href="#padplus2">PadPlus 2</a></li>
+                <li><a href="#other-projects">更多项目</a></li>
+            </ul>
+            <a class="contact-link" href="mailto:cot@cotzhang.cn">
+                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 6 8.5 6.5L20.5 6"/></svg>
+                cot@cotzhang.cn
+            </a>
         </nav>
     </header>
 
-    <main>
-        <section class="hero-dual" id="home" aria-label="主要产品展示">
-            <article class="monitor-section" id="monitor" aria-labelledby="monitor-title">
-                <div class="monitor-content">
-                    <div class="monitor-badge">
-                        <span class="material-symbols-outlined" aria-hidden="true">verified_user</span>
-                        自律 + 管控 · 双模式智能守护
-                    </div>
-                    <h2 class="monitor-title" id="monitor-title">Monitor</h2>
-                    <p class="monitor-subtitle">智能设备管控平台</p>
-                    <p class="monitor-desc">基于 DeviceOwner 底层权限的智能设备管控平台，覆盖界面级内容管控、AI 实时检测、行为报告与 MonitorClaw。自律可量化、管控可落地，从纳管到审批形成守护闭环。</p>
-                    <ul class="monitor-features" aria-label="Monitor 核心能力">
-                        <li>界面级管控</li>
-                        <li>AI 实时检测</li>
-                        <li>行为报告</li>
-                        <li>短视频防刷</li>
-                        <li>MonitorClaw · MCP</li>
-                    </ul>
-                    <div class="monitor-buttons">
-                        <a href="https://qinglv.cloud" class="btn-monitor-primary" target="_blank" rel="noopener noreferrer" aria-label="访问 Monitor 官方网站">
-                            <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span>访问官网
+    <main id="home">
+        <section id="qinglv" class="hero" aria-labelledby="qinglv-name">
+            <div class="wrap hero-inner">
+                <div class="intro">
+                    <a id="qinglv-name" class="product-name" href="https://qinglv.cloud/" target="_blank" rel="noopener noreferrer">
+                        <img src="img/qinglv/logo.png" width="52" height="52" alt="">轻律
+                    </a>
+                    <h1><span>少刷一会儿，</span>专心做自己的事</h1>
+                    <p>用轻律屏蔽容易分心的短视频，按课表自动开启专注，把待办和截止时间记在同一个地方。</p>
+                    <div class="actions">
+                        <a href="https://qinglv.cloud/" class="action" target="_blank" rel="noopener noreferrer">
+                            访问轻律官网<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
                         </a>
-                        <a href="https://github.com/cotzhang/Monitor" class="btn-monitor-secondary" target="_blank" rel="noopener noreferrer" aria-label="查看 Monitor GitHub 仓库">
-                            <i class="fab fa-github" aria-hidden="true"></i>GitHub
-                        </a>
-                        <a href="https://github.com/cotzhang/Monitor/releases" class="btn-monitor-secondary" target="_blank" rel="noopener noreferrer" aria-label="下载 Monitor 应用">
-                            <span class="material-symbols-outlined" aria-hidden="true">download</span>下载
+                        <a href="https://qinglv.cloud/#download" class="action quiet" target="_blank" rel="noopener noreferrer">
+                            <svg class="icon" aria-hidden="true"><use href="#download"/></svg>下载 Android 版
                         </a>
                     </div>
                 </div>
-            </article>
-
-            <article class="papergen-section" id="papergen" aria-labelledby="papergen-title">
-                <div class="papergen-badge">
-                    <span class="material-symbols-outlined" style="font-size: 1rem;" aria-hidden="true">auto_awesome</span>
-                    免费 · 可调温
+                <div class="showcase">
+                    <svg class="birds" viewBox="0 0 155 90" aria-hidden="true" fill="currentColor">
+                        <path d="M11 55q9-3 17 3 7-11 22-12-13 4-21 17-7-7-18-8Z"/>
+                        <path d="M55 15q12 0 20 10 12-10 30-8-18 1-31 14-6-10-19-16Z"/>
+                        <path d="M96 60q10-2 15 3 3-7 14-9-9 4-13 13-7-6-16-7Z"/>
+                    </svg>
+                    <div class="phone home-screen">
+                        <img src="img/qinglv/hero-home.jpg" width="1080" height="2400" fetchpriority="high" alt="轻律首页，显示短视频屏蔽状态、放松时间、今日课程和待办">
+                    </div>
+                    <div class="phone schedule-screen">
+                        <img src="img/qinglv/schedule.jpg" width="1080" height="2400" alt="轻律一周课表，可按上课时间自动开启专注">
+                    </div>
                 </div>
-                <h2 class="papergen-title" id="papergen-title">Tempra</h2>
-                <p class="papergen-desc">免费的可调温 AI 学术写作助手，支持 AI 写文章、文章审阅与批注、AIGC 降重。智能生成学术论文、毕业论文、研究报告等，提供参考文献管理与多格式导出。</p>
+            </div>
+        </section>
 
+        <section id="management" class="management" aria-labelledby="management-title">
+            <div class="wrap management-inner">
+                <div>
+                    <h2 id="management-title" class="product-name">
+                        <img src="img/qinglv/management.webp" width="56" height="56" alt="">轻律管控
+                    </h2>
+                    <p>在设备上授权后，就能从管理端查看使用报告、设置应用限时，处理临时使用申请。</p>
+                    <a href="https://monitor.cotzhang.cn/" class="action" target="_blank" rel="noopener noreferrer">
+                        进入管理端<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+                    </a>
+                </div>
+                <img class="devices" src="img/qinglv/devices.svg" width="480" height="270" alt="">
+            </div>
+        </section>
+
+        <section class="papergen-section" id="papergen" aria-labelledby="papergen-title">
+            <div class="wrap tempra-inner">
+                <div class="tempra-intro">
+                    <div class="papergen-badge">
+                        <svg class="icon" aria-hidden="true"><use href="#spark"/></svg>
+                        免费 · 可调温
+                    </div>
+                    <h2 class="papergen-title" id="papergen-title">Tempra</h2>
+                    <p class="papergen-desc">免费的可调温 AI 学术写作助手，支持 AI 写文章、文章审阅与批注、AIGC 降重。智能生成学术论文、毕业论文、研究报告等，提供参考文献管理与多格式导出。</p>
+
+                    <div class="papergen-buttons">
+                        <a href="https://tempra.chat" class="btn-papergen-filled" target="_blank" rel="noopener noreferrer" aria-label="访问 Tempra 官方网站">
+                            <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>访问官网
+                        </a>
+                    </div>
+                </div>
                 <div class="papergen-cards" role="list" aria-label="Tempra 核心功能">
                     <div class="papergen-card" role="listitem">
-                        <span class="material-symbols-outlined papergen-card-icon" aria-hidden="true">auto_fix_high</span>
+                        <svg class="icon" aria-hidden="true"><use href="#spark"/></svg>
                         <h3 class="papergen-card-title">降 AIGC</h3>
                         <p class="papergen-card-desc">一键降低 AIGC 率，保留语意与学术规范，免费降重</p>
                     </div>
                     <div class="papergen-card" role="listitem">
-                        <span class="material-symbols-outlined papergen-card-icon" aria-hidden="true">edit_note</span>
+                        <svg class="icon" aria-hidden="true"><use href="#edit"/></svg>
                         <h3 class="papergen-card-title">文章审阅与批注</h3>
                         <p class="papergen-card-desc">AI 智能审阅文章，自动批注与批改，快速定位问题</p>
                     </div>
                     <div class="papergen-card" role="listitem">
-                        <span class="material-symbols-outlined papergen-card-icon" aria-hidden="true">thermostat</span>
+                        <svg class="icon" aria-hidden="true"><use href="#thermometer"/></svg>
                         <h3 class="papergen-card-title">温度自由调节</h3>
                         <p class="papergen-card-desc">自由调节生成温度，精准控制文章风格与创造性</p>
                     </div>
                     <div class="papergen-card" role="listitem">
-                        <span class="material-symbols-outlined papergen-card-icon" aria-hidden="true">download</span>
+                        <svg class="icon" aria-hidden="true"><use href="#download"/></svg>
                         <h3 class="papergen-card-title">多格式导出</h3>
                         <p class="papergen-card-desc">支持 Word、PDF 等多格式一键导出，保留排版</p>
                     </div>
                 </div>
+            </div>
+        </section>
 
-                <div class="papergen-buttons">
-                    <a href="https://tempra.chat" class="btn-papergen-filled" target="_blank" rel="noopener noreferrer" aria-label="访问 Tempra 官方网站">
-                        <span class="material-symbols-outlined" style="font-size: 1rem;" aria-hidden="true">open_in_new</span>访问官网
+        <section class="hechuan-section" id="hechuan" aria-labelledby="hechuan-title">
+            <img class="hechuan-art" src="img/hechuan/hechuan.webp" width="1672" height="941" loading="lazy" decoding="async" alt="城轨列车穿过江畔的楼群与绿树">
+            <div class="hechuan-content">
+                <h2 class="hechuan-title" id="hechuan-title">禾川纪事<span aria-hidden="true">营造</span></h2>
+                <p class="hechuan-subtitle">可联机的第一人称城市模拟游戏</p>
+                <p class="hechuan-desc">和朋友从一条路开始建城。在市政厅规划街区和公交线路，再走到站台，搭上你们开通的第一班车。</p>
+                <div class="hechuan-actions">
+                    <a class="hechuan-play" href="https://static.hcjs.cotzhang.cn/" target="_blank" rel="noopener noreferrer" aria-label="开始游玩禾川纪事网页版">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 4a2 2 0 0 1 3-1.7l13 8a2 2 0 0 1 0 3.4l-13 8A2 2 0 0 1 5 20Z"/></svg>开始游玩
+                    </a>
+                    <a href="https://hcjs.cotzhang.cn/" target="_blank" rel="noopener noreferrer" aria-label="访问禾川纪事游戏官网">
+                        <svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h7v7M21 3 10 14M10 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/></svg>游戏官网
                     </a>
                 </div>
-            </article>
+                <p class="hechuan-platforms">网页版　·　Windows　·　Android</p>
+            </div>
         </section>
 
         <section class="padplus-spotlight" id="padplus2" aria-labelledby="padplus2-title">
@@ -1084,30 +270,30 @@
                 <article class="padplus-card">
                     <div class="padplus-card__hero">
                         <span class="padplus-badge">
-                            <i class="fas fa-tablet-alt" aria-hidden="true"></i>平板+ · 教育客户端
+                            <svg class="icon" aria-hidden="true"><use href="#tablet"/></svg>平板+ · 教育客户端
                         </span>
                         <h2 class="padplus-card__title" id="padplus2-title">PadPlus 2</h2>
                         <p class="padplus-card__lead">用科技赋能教育</p>
                         <p class="padplus-card__desc">睿易少年派平板桌面客户端，支持导出课件、题目作答、错题本查看导出、文件上传、观看课堂实录、在线答疑等功能，帮助学生利用平板更高效率学习。</p>
                         <div class="padplus-card__actions">
                             <a href="padplus2.html" class="btn-padplus-primary" target="_blank" rel="noopener noreferrer" aria-label="进入 PadPlus 2 官网">
-                                <i class="fas fa-globe" aria-hidden="true"></i>进入官网
+                                <svg class="icon" aria-hidden="true"><use href="#globe"/></svg>进入官网
                             </a>
                             <a href="/download.html" class="btn-padplus-ghost" target="_blank" rel="noopener noreferrer" aria-label="PadPlus 2 立即下载">
-                                <i class="fas fa-download" aria-hidden="true"></i>立即下载
+                                <svg class="icon" aria-hidden="true"><use href="#download"/></svg>立即下载
                             </a>
                         </div>
                     </div>
                     <div class="padplus-card__body">
                         <h3>核心功能</h3>
                         <ul class="padplus-features" aria-label="PadPlus 2 主要功能">
-                            <li><i class="fas fa-book-open" aria-hidden="true"></i>自主学习与课件导出</li>
-                            <li><i class="fas fa-upload" aria-hidden="true"></i>资源库文件上传</li>
-                            <li><i class="fas fa-list-alt" aria-hidden="true"></i>试题本查看导出</li>
-                            <li><i class="fas fa-comments" aria-hidden="true"></i>在线答疑</li>
-                            <li><i class="fas fa-users" aria-hidden="true"></i>学校班级成员查看</li>
-                            <li><i class="fas fa-mobile-alt" aria-hidden="true"></i>设备互联</li>
-                            <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i>平板定位</li>
+                            <li><svg class="icon" aria-hidden="true"><use href="#book"/></svg>自主学习与课件导出</li>
+                            <li><svg class="icon" aria-hidden="true"><use href="#upload"/></svg>资源库文件上传</li>
+                            <li><svg class="icon" aria-hidden="true"><use href="#list"/></svg>试题本查看导出</li>
+                            <li><svg class="icon" aria-hidden="true"><use href="#chat"/></svg>在线答疑</li>
+                            <li><svg class="icon" aria-hidden="true"><use href="#users"/></svg>学校班级成员查看</li>
+                            <li><svg class="icon" aria-hidden="true"><use href="#tablet"/></svg>设备互联</li>
+                            <li><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>平板定位</li>
                         </ul>
                     </div>
                 </article>
@@ -1131,10 +317,10 @@
                     </div>
                     <div class="card-footer">
                         <a href="https://github.com/cotzhang/app.Cot-Hypernet2/releases" class="btn btn-primary" target="_blank" rel="noopener noreferrer" aria-label="下载 Hypernet 应用">
-                            <i class="fas fa-download btn-icon" aria-hidden="true"></i>立即下载
+                            <svg class="icon" aria-hidden="true"><use href="#download"/></svg>立即下载
                         </a>
                         <a href="https://github.com/cotzhang/app.Cot-Hypernet2" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" aria-label="查看 Hypernet 项目地址">
-                            <i class="fab fa-github btn-icon" aria-hidden="true"></i>项目地址
+                            <svg class="icon" aria-hidden="true"><use href="#code"/></svg>项目地址
                         </a>
                     </div>
                 </article>
@@ -1150,13 +336,13 @@
                     </div>
                     <div class="card-footer">
                         <a href="https://cotzhang.cn/padplus2.html" class="btn btn-primary" aria-label="查看 PadPlus 2 详情">
-                            <i class="fas fa-info-circle btn-icon" aria-hidden="true"></i>查看详情
+                            <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>查看详情
                         </a>
                         <a href="https://github.com/cotzhang/app.Cot-Myipad-Plus" class="btn btn-secondary" aria-label="查看 PadPlus 项目">
-                            <i class="fab fa-github btn-icon" aria-hidden="true"></i>PadPlus项目
+                            <svg class="icon" aria-hidden="true"><use href="#code"/></svg>PadPlus项目
                         </a>
                         <a href="https://github.com/cotzhang/Cot-Myipad-Plus-2" class="btn btn-secondary" aria-label="查看 PadPlus 2 代码">
-                            <i class="fab fa-github btn-icon" aria-hidden="true"></i>PadPlus2代码
+                            <svg class="icon" aria-hidden="true"><use href="#code"/></svg>PadPlus2代码
                         </a>
                     </div>
                 </article>
@@ -1172,7 +358,7 @@
                     </div>
                     <div class="card-footer">
                         <a href="https://github.com/cotzhang/app.Cot-Multiplayer-Chinese-Chess" class="btn btn-primary" target="_blank" rel="noopener noreferrer" aria-label="查看中国象棋项目地址">
-                            <i class="fab fa-github btn-icon" aria-hidden="true"></i>项目地址
+                            <svg class="icon" aria-hidden="true"><use href="#code"/></svg>项目地址
                         </a>
                     </div>
                 </article>
@@ -1188,7 +374,7 @@
                     </div>
                     <div class="card-footer">
                         <button class="btn btn-disabled" aria-disabled="true">
-                            <i class="fas fa-hourglass-half btn-icon" aria-hidden="true"></i>敬请期待
+                            <svg class="icon" aria-hidden="true"><use href="#thermometer"/></svg>敬请期待
                         </button>
                     </div>
                 </article>
@@ -1204,7 +390,7 @@
                     </div>
                     <div class="card-footer">
                         <button class="btn btn-disabled" aria-disabled="true">
-                            <i class="fas fa-hourglass-half btn-icon" aria-hidden="true"></i>敬请期待
+                            <svg class="icon" aria-hidden="true"><use href="#thermometer"/></svg>敬请期待
                         </button>
                     </div>
                 </article>
@@ -1220,10 +406,10 @@
                     </div>
                     <div class="card-footer">
                         <a href="https://github.com/cotzhang/app.Cot-Online-Wallpaper/releases" class="btn btn-primary" target="_blank" rel="noopener noreferrer" aria-label="下载 Online Wallpaper 应用">
-                            <i class="fas fa-download btn-icon" aria-hidden="true"></i>立即下载
+                            <svg class="icon" aria-hidden="true"><use href="#download"/></svg>立即下载
                         </a>
                         <a href="https://github.com/cotzhang/app.Cot-Online-Wallpaper" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" aria-label="查看 Online Wallpaper 项目卡片">
-                            <i class="fab fa-github btn-icon" aria-hidden="true"></i>项目卡片
+                            <svg class="icon" aria-hidden="true"><use href="#code"/></svg>项目卡片
                         </a>
                     </div>
                 </article>
@@ -1239,7 +425,7 @@
                     </div>
                     <div class="card-footer">
                         <a href="https://anydraft.cotzhang.cn" class="btn btn-primary" target="_blank" rel="noopener noreferrer" aria-label="访问 AnyDraft 官网">
-                            <i class="fas fa-external-link-alt btn-icon" aria-hidden="true"></i>访问官网
+                            <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>访问官网
                         </a>
                     </div>
                 </article>
@@ -1250,13 +436,13 @@
             <div class="accordion" style="display: none;" aria-hidden="true">
                 <div class="accordion-header" role="button" tabindex="0" aria-expanded="false" aria-controls="tools-content">
                     <h3 class="accordion-title">小工具</h3>
-                    <i class="fas fa-chevron-down accordion-icon" aria-hidden="true"></i>
+                    <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
                 </div>
                 <div class="accordion-content" id="tools-content">
                     <div class="tool-card">
                         <h4 class="tool-title">广州中学奥鸽平板在线答疑登录器</h4>
                         <a href="https://cotzhang.cn/zxdy" class="btn btn-primary" aria-label="打开答疑登录器">
-                            <i class="fas fa-external-link-alt btn-icon" aria-hidden="true"></i>打开
+                            <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>打开
                         </a>
                     </div>
                 </div>
@@ -1270,38 +456,70 @@
         <p><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" style="color: inherit;">粤ICP备2026046518号</a></p>
     </footer>
 
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+            <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+            <symbol id="spark" viewBox="0 0 24 24"><path d="m10 3 2.5 7.5L20 13l-7.5 2.5L10 23l-2.5-7.5L1 13l6.5-2.5ZM19 1v6m-3-3h6"/></symbol>
+            <symbol id="edit" viewBox="0 0 24 24"><path d="M13 3H4v18h16V11m-10 3 1-4 8-8 3 3-8 8Z"/></symbol>
+            <symbol id="thermometer" viewBox="0 0 24 24"><path d="M8 13V5a3 3 0 0 1 6 0v8a5 5 0 1 1-6 0ZM11 9v8m7-12h3m-3 4h2"/></symbol>
+            <symbol id="tablet" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M11 18h2"/></symbol>
+            <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></symbol>
+            <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
+            <symbol id="upload" viewBox="0 0 24 24"><path d="M12 16V3M7 8l5-5 5 5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+            <symbol id="list" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 8h.1m3 0H17m-9 4h.1m3 0H17m-9 4h.1m3 0H17"/></symbol>
+            <symbol id="chat" viewBox="0 0 24 24"><path d="M2 6a3 3 0 0 1 3-3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H9l-6 4Z"/></symbol>
+            <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a7 6 0 0 1 14 0v2M16 3q7 4 0 8m2 3q4 2 4 7"/></symbol>
+            <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+            <symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+        </defs>
+    </svg>
+
     <script>
-        const navbar = document.getElementById('navbar');
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 10) {
-                navbar.classList.add('scrolled');
-            } else {
-                navbar.classList.remove('scrolled');
+        const nav = document.querySelector('.navbar');
+        const toggle = nav.querySelector('.navbar-toggle');
+        const links = Array.from(nav.querySelectorAll('.navbar-links a'));
+        const sections = links.map(link => document.querySelector(link.hash));
+        const closeMenu = () => toggle.setAttribute('aria-expanded', 'false');
+
+        toggle.addEventListener('click', () => {
+            toggle.setAttribute('aria-expanded', String(toggle.getAttribute('aria-expanded') !== 'true'));
+        });
+        document.addEventListener('click', event => {
+            if (!toggle.contains(event.target)) closeMenu();
+        });
+        document.addEventListener('keydown', event => {
+            if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+                closeMenu();
+                toggle.focus();
             }
         });
-
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({ behavior: 'smooth' });
-                }
-            });
+        nav.addEventListener('focusout', event => {
+            if (!nav.contains(event.relatedTarget)) closeMenu();
         });
+        matchMedia('(max-width: 900px)').addEventListener('change', closeMenu);
+
+        let current = links[0];
+        function markSection() {
+            const atEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+            const line = nav.offsetHeight + 40;
+            const index = atEnd ? links.length - 1 : sections.findLastIndex(section => section.getBoundingClientRect().top <= line);
+            const active = links[Math.max(index, 0)];
+            if (active !== current) {
+                current.removeAttribute('aria-current');
+                active.setAttribute('aria-current', 'location');
+                current = active;
+            }
+        }
+        window.addEventListener('scroll', markSection, { passive: true });
+        window.addEventListener('resize', markSection);
+        markSection();
 
         document.querySelectorAll('.accordion-header').forEach(header => {
             header.addEventListener('click', () => {
-                const accordion = header.parentElement;
-                accordion.classList.toggle('active');
+                const open = header.parentElement.classList.toggle('active');
+                header.setAttribute('aria-expanded', String(open));
             });
-        });
-
-        document.querySelectorAll('a').forEach(link => {
-            if (link.hostname && link.hostname !== window.location.hostname) {
-                link.setAttribute('target', '_blank');
-                link.setAttribute('rel', 'noopener noreferrer');
-            }
         });
     </script>
 </body>
