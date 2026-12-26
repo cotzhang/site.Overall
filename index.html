@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CotZhang - 项目展示</title>
-    <meta name="description" content="CotZhang 的个人项目，包括轻律自律应用、轻律管控管理端、Tempra AI 学术写作助手和可联机的第一人称城市模拟游戏《禾川纪事》。">
+    <meta name="description" content="CotZhang 的个人项目，包括轻律和配套的管理端「轻律管控」、Tempra AI 学术写作助手和可联机的第一人称城市模拟游戏《禾川纪事》。">
     <meta name="keywords" content="CotZhang, 轻律, 轻律管控, 专注, 短视频屏蔽, 设备管理, Tempra, 禾川纪事, 城市模拟游戏, 多人联机, 学术写作, 论文排版">
     <meta name="author" content="CotZhang">
     <meta name="robots" content="index, follow">
@@ -76,7 +76,7 @@
                 "about": {
                     "@id": "https://cotzhang.cn/#person"
                 },
-                "description": "CotZhang 的个人项目，包括轻律自律应用、轻律管控管理端、Tempra AI 学术写作助手和可联机的第一人称城市模拟游戏《禾川纪事》。",
+                "description": "CotZhang 的个人项目，包括轻律和配套的管理端「轻律管控」、Tempra AI 学术写作助手和可联机的第一人称城市模拟游戏《禾川纪事》。",
                 "inLanguage": "zh-CN"
             },
             {
@@ -165,7 +165,7 @@
                         <img src="img/qinglv/logo.png" width="52" height="52" alt="">轻律
                     </a>
                     <h1><span>少刷一会儿，</span>专心做自己的事</h1>
-                    <p>用轻律屏蔽容易分心的短视频，按课表自动开启专注，把待办和截止时间记在同一个地方。</p>
+                    <p>用轻律屏蔽短视频，按课表自动开启专注。把作业和计划记进待办，截止前收到提醒。</p>
                     <div class="actions">
                         <a href="https://qinglv.cloud/" class="action" target="_blank" rel="noopener noreferrer">
                             访问轻律官网<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
@@ -197,7 +197,7 @@
                     <h2 id="management-title" class="product-name">
                         <img src="img/qinglv/management.webp" width="56" height="56" alt="">轻律管控
                     </h2>
-                    <p>在设备上授权后，就能从管理端查看使用报告、设置应用限时，处理临时使用申请。</p>
+                    <p>设备授权后，你可以查看使用报告、设置应用限时，审批临时使用申请。</p>
                     <a href="https://monitor.cotzhang.cn/" class="action" target="_blank" rel="noopener noreferrer">
                         进入管理端<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
                     </a>
@@ -279,7 +279,7 @@
                             <a href="padplus2.html" class="btn-padplus-primary" target="_blank" rel="noopener noreferrer" aria-label="进入 PadPlus 2 官网">
                                 <svg class="icon" aria-hidden="true"><use href="#globe"/></svg>进入官网
                             </a>
-                            <a href="/download.html" class="btn-padplus-ghost" target="_blank" rel="noopener noreferrer" aria-label="PadPlus 2 立即下载">
+                            <a href="download.html" class="btn-padplus-ghost" target="_blank" rel="noopener noreferrer" aria-label="PadPlus 2 立即下载">
                                 <svg class="icon" aria-hidden="true"><use href="#download"/></svg>立即下载
                             </a>
                         </div>
@@ -300,7 +300,7 @@
             </div>
         </section>
 
-        <section class="other-projects" id="other-projects" aria-labelledby="other-projects-title">
+        <section class="other-projects wrap" id="other-projects" aria-labelledby="other-projects-title">
             <div class="section-title">
                 <h2 id="other-projects-title">更多项目</h2>
             </div>
@@ -430,7 +430,6 @@
                     </div>
                 </article>
 
-
             </div>
 
             <div class="accordion" style="display: none;" aria-hidden="true">
@@ -503,8 +502,9 @@
         function markSection() {
             const atEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
             const line = nav.offsetHeight + 40;
-            const index = atEnd ? links.length - 1 : sections.findLastIndex(section => section.getBoundingClientRect().top <= line);
-            const active = links[Math.max(index, 0)];
+            let index = links.length - 1;
+            while (!atEnd && index > 0 && sections[index].getBoundingClientRect().top > line) index--;
+            const active = links[index];
             if (active !== current) {
                 current.removeAttribute('aria-current');
                 active.setAttribute('aria-current', 'location');
